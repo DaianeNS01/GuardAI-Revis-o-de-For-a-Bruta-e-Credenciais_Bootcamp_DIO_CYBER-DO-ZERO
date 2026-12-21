@@ -131,58 +131,6 @@ Este projeto tem finalidade **exclusivamente educacional**.
 
 ---
 
-## 📦 Como publicar no GitHub (passo a passo)
-
-### 1. Crie sua conta
-
-- Acesse `https://github.com`
-- Clique em **Sign up** e crie sua conta.
-
-### 2. Organize os arquivos no computador
-
-Crie uma pasta com a estrutura acima, com **todos os arquivos** e a pasta `images/` (se tiver prints).
-
-### 3. Crie o repositório
-
-- No GitHub, clique no **+** → **New repository**
-- **Repository name:** `guardai-brute-force` (minúsculas, sem acento)
-- **Description:** `Especialização defensiva do GuardAI em força bruta e credenciais`
-- Marque **Public**
-- **Não** marque "Add a README file"
-
-### 4. Suba os arquivos
-
-- Na página do repositório, clique em **uploading an existing file**
-- Arraste todos os arquivos e pastas
-- Em **Commit changes**, escreva `feat: adiciona skill de força bruta`
-- Clique em **Commit changes**
-
-### 5. Copie o link
-
-- O link terá este formato:
-
-```text
-https://github.com/seu-usuario/guardai-brute-force
-```
-
-- Envie esse link na plataforma da DIO.
-
----
-
-## ✅ Checklist final antes de submeter
-
-| Item | Confere? |
-|---|---|
-| Skill tem `name` e `description` no topo do SKILL.md? | ☐ |
-| Skill aparece na tabela de skills do `AGENTS.md`? | ☐ |
-| O repositório está **público**? | ☐ |
-| O nome do repositório está em **minúsculas e sem acento**? | ☐ |
-| `README.md`, `SKILL.md` e `brute-force-basics.md` têm conteúdo? | ☐ |
-| Os prints mostram análise e perguntas de contexto? | ☐ |
-| O link é do **repositório**, não de um arquivo dentro dele? | ☐ |
-
----
-
 ## 🙌 Resultado esperado
 
 Ao final deste projeto, o GuardAI deixa de apenas "explicar o que é força bruta" e passa a
